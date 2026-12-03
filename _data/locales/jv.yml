@@ -1,1 +1,142 @@
-{}
+site_title: Mbukak opensuse
+site_title_short: Entuk
+site_description: Sinau babagan distribusi openSUSE lan download kanthi gratis
+site_copyright: © 2025 kontributor openSUSE
+search: Nggolek
+translate: Terjemahaké
+source_code: Sumbere kode
+license: Lisensi
+learn_more: Sinau Luwih
+toggle_dropdown: Tombol pamicu tampilan
+close: Nutup
+redirect: Pangalihan otomatis
+cd_desc: Kanggo CD lan USB stick
+dvd_desc: Kanggo CD lan USB stick
+usb_desc: Kanggo USB stick
+metalink: Metalink
+pick_mirror: Milih Mirror
+checksum: Jumlah pamriksan
+signature: Tandha
+torrent_file: Berkas Torrent
+offline_updated_image: Gambar Offline sing dianyari
+offline_image: Gambar Offline
+iso_image: Gambar ISO
+offline_desc: |
+  Ngemot koleksi piranti lunak sing akeh kanggo nggunakake desktop utawa server.
+  Cocog kanggo instalasi utawa upgrade.
+offline_updated_desc: |
+  Gambar instalasi offline kanthi nganyari paling anyar.
+  Cocog kanggo instalasi utawa upgrade
+oem_images: Gambar OEM kanggo Vendor Hardware.
+oem_images_info: Loro-lorone pilihan nginstal gambar sistem sing 
+  padha.<br>Gunakake file RAW kanthi alat manual (kayata dd), utawa ISO sing 
+  bisa diinstal kanthi otomatis kanggo penyebaran sing dipandu.
+oem_preconfigured_image_gnome: OEM Preconfigured Image karo GNOME (raw)
+oem_preconfigured_image_kde: OEM Pra konfigurasi Image karo KDE ((raw)
+oem_preconfigured_image_desc: OEM Images for Hardware Vendors.
+oem_image_gnome: OEM Self-install Image karo GNOME (iso)
+oem_image_kde: OEM Self-install Image karo KDE (iso)
+oem_image_desc: OEM Gambar sing dipasang kanthi otomatis
+network_image: Gambar jaringan
+network_desc: |
+  Ngundhuh sistem instalasi lan kabeh paket saka online
+  panyimpenan. Cocog kanggo instalasi utawa upgrade.
+selfinstalling_images: Gambar sing Instal Dhewe
+selfinstalling_ch_image: Host wadhah sing dipasang dhewe
+selfinstalling_k3s_image: nginstal dhewe k3s Host
+encrypted_image: Gambar Disk sing Enkripsi Lengkap (raw)
+kvm_image: Gambar KVM lan XEN
+kvm_sdboot_image: Gambar KVM karo systemd-boot
+kvm_ch_image: KVM and XEN Container Host
+kvm_desc: Kanggo digunakake ing hypervisors KVM utawa XEN HVM
+xen_image: XEN
+xen_desc: Kanggo digunakake ing XEN PV hypervisors
+hyperv_image: Gambar MS HyperV
+hyperv_ch_image: konterner utomo MS HyperV
+hyperv_desc: Kanggo mbukak mesin virtual ing MS HyperV
+vmware_image: gambar VMware
+vmware_ch_image: Kontainer utomo VMware
+vmware_desc: Kanggo mbukak mesin virtual ing VMware
+vmware_vmx_image: VMware VMX
+rpi_image: RaspberryPi
+rpi_ch_image: Host Kontainer RaspberryPi
+pine_image: Pine64
+pine_ch_image: Pine64 Kontainer Host
+packages_image: Gambar Paket
+packages_image_desc: Media sing ngemot repositori offline kanthi paket.
+openstack_image: OpenStack-Cloud
+openstack_ch_image: Host Kontainer OpenStack-Cloud
+openstack_desc: Kanggo mbukak mesin virtual ing OpenStack
+virtualbox_image: VirtualBox
+installation_images: Instalasi
+ports_images: Ports
+ports_info: |
+  Port openSUSE Leap kanggo arsitektur liyane saka PC sing
+  dikelola dening tim komunitas sing kapisah, kanthi sumber daya sing winates.
+jeos_images: JeOS
+jeos_info: Minimal gambar VM. Kanggo gambar Arm JeOS, mangga pindhah menyang 
+  kaca  <a 
+  href="https://en.opensuse.org/Portal:Arm#Release_supported_platforms">Arm wiki
+  page</a>
+minimal_vm_images: Mesin Virtual Minimal
+minimal_vm_info: Mirip karo gambar SUSE Linux Enterprise Server Minimal-VM. 
+  Kanggo gambar Arm JeOS, mangga pindhah menyang <a 
+  href="https://en.opensuse.org/Portal:Arm#Release_supported_platforms">Arm wiki
+  page</a>
+immutable_images: Ora owah
+immutable_images_info: Leap Immutable minangka varian sistem file root Leap sing
+  mung diwaca, sing ngganti Leap Micro saka Leap 16.1. Gambar-gambar sing 
+  dipasang kanthi otomatis minangka rekomendasi kanggo instalasi adhedhasar USB.
+  Konfigurasi sistem ing wiwitan wiwitan nganggo <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Ignition">Ignition</a> utawa <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a>.
+server_aarch64: Server lan papan 64-bit UEFI Arm (aarch64)
+server_x86_64: Server lan papan 64-bit UEFI Arm (aarch64)
+live_images: Urip
+vm_images: Mesin virtual
+cloud_images: Awan
+cloud_image: Gambar awan
+harvester_cloud_image: Gambar Harvester lan Cloud
+cloud_minimal_desc: Gambar KVM lan Xen minimal kanggo cloud-init
+hardware_images: Perangkat atos
+gnome_cd: GNOME LiveCD
+kde_cd: KDE LiveCD
+xfce_cd: Xfce LiveCD
+rescue_cd: Nylametake LiveCD
+live_info: |
+  Elinga watesan gambar urip ing ngisor iki:
+  * Sampeyan ora kudu digunakake kanggo nginstal utawa nganyarke. Mangga nggunakake media instalasi tinimbang
+  * Dheweke duwe paket lan pilihan driver sing winates, mula ora bisa dianggep refleksi sing akurat manawa distribusi bakal bisa digunakake ing hardware sampeyan utawa ora
+  * Kernel lan initrd ora bisa dianyari, mula ora bisa digunakake minangka instalasi sing tetep
+microos_desc: Sistem operasi (OS) ingkang adhedhasar openSUSE Tumbleweed ingkang
+  nyawisaken pamanyaran transaksional (atomik) ing nginggilipun sistem berkas 
+  (filesystem) oyod btrfs ingkang namung saged dipunwaos (read-only)
+choosing_media: Milih Media ingkang Badhé Dipunundhuh
+choosing_media_p1: |
+  Gambar Offline biasane dianjurake amarga ngemot paling
+  paket kasedhiya ing distribusi lan ora mbutuhake jaringan
+  sambungan nalika instalasi.
+choosing_media_agama_p1: |
+  <a href="https://github.com/agama-project/agama">Agama</a> yaiku installer anyar sing bisa digunakake kanggo nginstal Leap 16 lan Tumbleweed.
+  Ana rencana kanggo ndhukung instalasi offline ing Agama. Media panginstalan liyané kaya déné gambar panginstalan otomatis bakal ditambahaké mengko.
+choosing_media_p2: |
+  Gambar Jaringan dianjurake kanggo pangguna sing duwe watesan
+  bandwidth ing sambungan internet, amarga iku mung bakal ngundhuh
+  paket padha milih kanggo nginstal, kang kamungkinan kanggo
+  kurang saka 4.7GB.
+choosing_media_micro_p2: |
+  Leap Micro ora ana maneh karo installer tradisional, pangguna kudu nggunakake media Self-install.
+  Packages Image anyar mung minangka simpenan offline saka repositori rpm Leap Micro kanggo sing duwe lingkungan terisolasi.
+documentation: Babakan dokumentasi
+documentation_startup_guide: Pandhuan wiwitan openSUSE
+documentation_release_notes: Cathetan Release
+documentation_license: License
+documentation_license_link: https://en.opensuse.org/openSUSE:License
+documentation_full_documentation: Sak kabehanne babagan dokumentasi
+leap_switch: Cara  sing gampang kanggo ngalih menyang openSUSE Leap
+leap_switch_p1: |
+  Yen sampeyan wis mbukak openSUSE sampeyan bisa nganyarke dening booting saka
+  DVD / USB lan milih upgrade, utawa nindakake  ⁇ Online Upgrade ⁇  ing sawetara
+  printah.
+leap_switch_instructions: Pandhuan Nganyarke Online.
+leap_switch_instructions_link: https://en.opensuse.org/SDB:System_upgrade
