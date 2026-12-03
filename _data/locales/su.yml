@@ -171,3 +171,105 @@ upgrade_table_linux: Tina vérsi nu leuwih heubeul atawa distro Linux séjén
 requirements_hdd_size_desc: $value ruang disk nu sadia
 close: Tutup
 redirect: Alihan
+toggle_dropdown: Ngagantikeun Dropdown
+leap_switch_p1: |
+  Lamun anjeun geus ngajalankeun openSUSE Anjeun bisa ngamutahirkeun ku booting ti
+
+  DVD / USB jeung milih pamutahiran, atawa ngalaksanakeun  ⁇ Online Upgrade ⁇  dina sababaraha
+
+  paréntah
+requirements_mem_desc: $value fisik RAM + memori tambahan pikeun beban gawé 
+  Anjeun
+requirements_hdd_desc: Leuwih ti 40GB rohangan hard drive bébas
+requirements_hdd_swap_info: swap space dinonaktipkeun supados kubernet tiasa 
+  dianggo leres
+requirements_hdd_ssd_info: laju nulis tinggi SSD
+requirements_dvd_desc: Boh hiji drive DVD atawa port USB pikeun média instalasi
+requirements_net_desc: Aksés Internet téh mantuan, sarta diperlukeun pikeun 
+  Network Installer
+requirements_net_conn: Konéktipitas pinuh antara sadaya mesin dina klaster
+requirements_net_mac: Ngaran host unik jeung alamat MAC pikeun unggal simpul
+tw_switch: Cara gampang pikeun pindah ka openSUSE Tumbleweed
+tw_switch_p1: |
+  Lamun anjeun geus ngajalankeun openSUSE Anjeun bisa ngamutahirkeun ku booting ti
+  DVD / USB jeung milih pamutahiran, atawa ngalaksanakeun  ⁇ Online Upgrade ⁇  dina sababaraha
+  paréntah.
+upgrade_table_linux_dvd: Kumaha cara ngaduruk DVD dina Linux.
+upgrade_table_linux_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_Linux
+upgrade_table_windows_dvd: Kumaha cara ngaduruk DVD dina Windows.
+upgrade_table_windows_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_Microsoft_Windows
+upgrade_table_mac_dvd: Kumaha cara ngaduruk DVD dina macOS.
+upgrade_table_mac_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_MacOS_X_.2810.3_and_above.29
+upgrade_table_linux_usb: Kumaha carana nyieun USB bootable dina Linux.
+upgrade_table_linux_usb_link: Kumaha carana nyieun USB bootable dina Linux.
+upgrade_table_windows_usb: Kumaha carana nyieun USB bootable dina Windows.
+upgrade_table_windows_usb_link: 
+  https://en.opensuse.org/SDB:Create_a_Live_USB_stick_using_Windows
+upgrade_table__mac_usb: Kumaha carana nyieun USB bootable dina macOS.
+upgrade_table__mac_usb_link: 
+  https://en.opensuse.org/SDB:Create_a_Live_USB_stick_using_Mac_OS_x
+verify_download: Pariksa Sadaya Download Anjeun Sateuacan Anjeun Paké
+verify_download_p1: |
+  Loba aplikasi nu bisa mariksa checksum tina hiji download. Pikeun pariksa
+  download Anjeun bisa jadi penting sabab verifies Anjeun bener geus meunang
+  File ISO Anjeun hayang ngundeur jeung teu sababaraha versi rusak.
+verify_download_p2: |
+  Pikeun unggal ISO, urang nawarkeun file checksum jeung SHA256 jumlah pakait, jeung file signature jeung signature cryptographic.
+verify_download_p3: |
+  Pikeun mastikeun integritas tina file diundeur Anjeun bisa make sha256sum pikeun pariksa checksum, jeung gpgv pikeun pariksa tanda tangan kriptografi.
+verify_download_pubkey: Eta kudu jadi
+verify_download_help: Pikeun leuwih pitulung verifying download Anjeun mangga 
+  baca
+verify_download_checksums_help: Checksums Pitulung
+verify_download_checksums_help_link: 
+  https://en.opensuse.org/SDB:Download_help#Checksums
+desktops: Loba desktops, tilu sacara standar
+desktops_p1: |
+  Prosés kontribusi openSUSE ngamungkinkeun pamekaran desktop pikeun
+  everybody, jadi anjeun boga pilihan pikeun nyokot hiji favorit anjeun dina
+  installer. Urang aktip fitur tilu lingkungan desktop, sarta nawarkeun
+  malah leuwih dina tampilan software dimekarkeun dina installer.
+installation: Install it how you want it
+installation_alt: Potret layar pamasangan
+installation_p1: |
+  Prosés instalasi openSUSE nyadiakeun Anjeun sareng sadaya pilihan
+  Anjeun bisa jadi kudu. Anjeun hoyong masang sistem Anjeun sareng mouse jeung
+  keyboard? Load nepi installer dina modeu grafis. Teu boga beurit
+  dina leungeun? Aktipkeun klien terminal jeung masang eta cara nu. Teu boga
+  aksés fisik kana mesin? Sambungkeun ka installer jarak jauh jeung
+  neruskeun jeung instalasi. Ieu jadi basajan.
+points_transparent: Sagalana transparan
+points_transparent_p1: |
+  Ti mimiti nepi ka rengse, unggal pakét nu mana kana sebaran
+  boga sakabéh sumber sarta ngawangun Aksara kabuka katempo pikeun sarerea
+  pikeun nempo. Teu yakin sumberna? Ngan mariksa kaluar dina layanan ngawangun.
+points_free: Parangkat lunak bébas? Pilihan Sadérék
+points_free_p1: |
+  Pakét dina sebaran dibagi kana bébas jeung non-bébas
+
+  repositories. Anjeun teu hayang make bungkusan non-bébas? Anjeun bisa kalayan gampang
+
+  nganonaktipkeun repositori non-bébas. Ieu pilihan Anjeun, teu ours.
+points_welcoming: Kontribusi ngabagéakeun
+points_welcoming_p1: |
+  Urang coba pangalusna urang mangga masarakat, jeung urang ngan bisa nyieun ieu
+  lumangsung lamun masarakat geus vokal ngeunaan naon maranéhna kudu. Éta naha urang
+  mastikeun nyumbang téh sakumaha gampang mungkin.
+preconfigured_image: Gambar nu geus dikonfigurasi (raw)
+preconfigured_image_desc: Gambar nu geus dikonfigurasi (raw)
+preconfigured_qcow_image: Gambar anu tos dikonfigurasi (qcow)
+preconfigured_dasd_image: Gambar anu tos dikonfigurasi pikeun DASD (raw)
+preconfigured_dasd_desc: Pikeun IBM zSystems jeung LinuxONE jeung ECKD DASD 
+  gudang
+preconfigured_fba_image: Gambar anu tos dikonfigurasi pikeun FBA (raw)
+preconfigured_fba_desc: Pikeun IBM zSystems jeung LinuxONE jeung gudang FBA DASD
+preconfigured_fcp_image: Gambar anu tos dikonfigurasi pikeun FCP (raw)
+preconfigured_fcp_desc: Pikeun IBM zSystems jeung LinuxONE jeung FCP 
+  disambungkeun SCSI gudang
+preconfigured_rt_image: Gambar RealTime nu tos dikonfigurasi (raw)
+encrypted_rt_image: Gambar RealTime anu énkripsi pinuh (raw)
+selfinstall_image: Gambar nu dipasang ku sorangan
+selfinstall_immutable_image: Gambar Otomatis-Instalasi Anu Teu Bisa Diédit
