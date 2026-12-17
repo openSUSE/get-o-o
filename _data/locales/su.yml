@@ -170,7 +170,7 @@ requirements_net: Jaringan
 upgrade_table_linux: Tina vérsi nu leuwih heubeul atawa distro Linux séjén
 requirements_hdd_size_desc: $value ruang disk nu sadia
 close: Tutup
-redirect: Alihan
+redirect: Alihkeun
 toggle_dropdown: Ngagantikeun Dropdown
 leap_switch_p1: |
   Lamun anjeun geus ngajalankeun openSUSE Anjeun bisa ngamutahirkeun ku booting ti
