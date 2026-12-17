@@ -174,9 +174,7 @@ redirect: Alihan
 toggle_dropdown: Ngagantikeun Dropdown
 leap_switch_p1: |
   Lamun anjeun geus ngajalankeun openSUSE Anjeun bisa ngamutahirkeun ku booting ti
-
-  DVD / USB jeung milih pamutahiran, atawa ngalaksanakeun  ⁇ Online Upgrade ⁇  dina sababaraha
-
+  DVD / USB jeung milih pamutahiran, atawa ngalaksanakeun ⁇ Online Upgrade ⁇ dina sababaraha
   paréntah
 requirements_mem_desc: $value fisik RAM + memori tambahan pikeun beban gawé 
   Anjeun
@@ -273,3 +271,31 @@ preconfigured_rt_image: Gambar RealTime nu tos dikonfigurasi (raw)
 encrypted_rt_image: Gambar RealTime anu énkripsi pinuh (raw)
 selfinstall_image: Gambar nu dipasang ku sorangan
 selfinstall_immutable_image: Gambar Otomatis-Instalasi Anu Teu Bisa Diédit
+selfinstall_immutable_desc: |
+  Varian anu teu bisa dirobah, kalawan sistem berkas root anu ngan bisa dibaca sarta pamutahiran transaksional.
+   Panerus Leap Micro. Konpigurasikeun dina boot munggaran ku
+  Ignition atawa Combustion.
+selfinstall_rt_image: Citra RealTime anu bisa masang sorangan
+snapper: Sistemna ruksak? Ayeuna mah teu masalah deui
+snapper_alt: Potret layar Modul Snapper YaST
+snapper_p1: |
+  Fitur Snapshot Sistem Berkas ngajaga sistem berkas anjeun ku cara nyieun cadangan
+   sacara otomatis nalika masang parangkat lunak jeung pamutahiran. 
+  Cukup boot tina snapshot saméméhna pikeun mulangkeun sistem anjeun 
+  kana kaayaan anu bisa dipaké dina sababaraha menit.
+software: Meunangkeun parangkat lunak heunteu sagampang kieu
+software_alt: Kantong Balanja
+software_p1: |
+  Terus terang, kudu ngadatangan unggal situs web pikeun meunangkeun
+   sakabéh parangkat lunak anu diperlukeun téh matak répot. 
+  Pusat parangkat lunak online ngajadikeun ieu leuwih gampang ku cara 
+  ngahijikeun parangkat lunak tina rupa-rupa sumber dina hiji tempat.
+software_get: Meunangkeun Parangkat Lunak
+transactional: Server Transaksional
+transactional_p1: |
+  Pamasang ayeuna ngarojong peran sistem anyar, nyaéta Server Transaksional, anu mangrupa hasil tina upaya openSUSE Kubic. 
+  Peran sistem ieu miboga sistem pamutahiran anyar anu nerapkeun pamutahiran sacara atomik (salaku hiji operasi) sarta gampang dibalikkeun deui lamun diperlukeun.
+  Fitur-fitur ieu dumasar kana parabot manajemén pakét anu jadi andelan ku sadaya distribusi SUSE jeung openSUSE séjén.
+   Ieu ngandung harti yén kalolobaan pisan pakét RPM anu bisa dipaké ku peran sistem séjén dina distribusi openSUSE ogé bisa dipaké ku peran sistem Server Transaksional.
+zypper: Zypper, manajer pakét karesep anyar anjeun
+zypper_alt: Potret layar zypper
