@@ -299,3 +299,14 @@ transactional_p1: |
    Ieu ngandung harti yén kalolobaan pisan pakét RPM anu bisa dipaké ku peran sistem séjén dina distribusi openSUSE ogé bisa dipaké ku peran sistem Server Transaksional.
 zypper: Zypper, manajer pakét karesep anyar anjeun
 zypper_alt: Potret layar zypper
+index: Distribusi openSUSE
+index_desktop: Destop
+zypper_p1: |
+  Gancang tur gampang diajarna. Nyadiakeun zypper-apt, lapisan kompatibilitas 
+  pikeun dipaké jeung paréntah apt jeung apt-get. 
+  Ieu dumasar kana libsolv, anu ngajamin prosés ngaréngsékeun dependénsi anu gancang tur bisa diulang deui. 
+  Antarbeungeutna écés tur dipasihan warna anu luyu sangkan gampang dibaca. 
+  Ieu mah sampurna, naon deui anu rék disebutkeun?
+index_p1: Pikeun desktop, server, jeung sagala rupa di antarana
+index_desktop_p1: Pilihan distribusi pikeun pamakéan desktop
+index_server: Server
