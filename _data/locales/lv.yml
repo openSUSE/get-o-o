@@ -1,1 +1,533 @@
-{}
+site_title: Iegūt openSUSE
+site_title_short: Iegūt
+site_description: Uzziniet vairāk par openSUSE distributīviem un lejupielādējiet
+  tos bez maksas
+site_copyright: © 2025 openSUSE līdzstrādnieki
+search: Meklēt
+translate: Tulkot
+source_code: Pirmkods
+license: Licence
+learn_more: Uzzināt vairāk
+toggle_dropdown: Pārslēgt nolaižamo izvēlni
+close: Aizvērt
+redirect: Pāradresēt
+leap_16_coming_soon: |
+  Leap 16.0, kas aizstās Leap 15.6, publiskais laidiens gaidāms 2025. gada rudenī. Leap 15.7 netiek plānots.<br/>
+  Vairāk informācijas meklējiet mūsu <a href="https://en.opensuse.org/openSUSE:Roadmap">ceļvedī</a> un vietnē <a href="https://news.opensuse.org/tag/leap">news.opensuse.org</a>, kur regulāri publicējam jaunumus.
+cd_desc: CD un USB zibatmiņai
+dvd_desc: DVD un USB zibatmiņai
+usb_desc: USB zibatmiņai
+metalink: Metalink
+pick_mirror: Izvēlēties spoguli
+checksum: Kontrolsumma
+signature: Paraksts
+torrent_file: Torenta datne
+offline_updated_image: Atjaunināts bezsaistes tēls
+offline_image: Bezsaistes tēls
+iso_image: ISO tēls
+offline_desc: |
+  Satur plašu programmatūras klāstu darbvirsmai vai serverim.
+  Piemērots instalēšanai vai jaunināšanai.
+offline_updated_desc: |
+  Bezsaistes instalēšanas tēls ar jaunākajiem atjauninājumiem.
+  Piemērots instalēšanai vai jaunināšanai.
+oem_images: OEM tēli aparatūras ražotājiem.
+oem_images_info: Abi varianti instalē vienu un to pašu sistēmas tēlu.<br>RAW 
+  datni lietojiet kopā ar manuāliem rīkiem (piem., dd), bet sāknējamo 
+  pašinstalējošo ISO – izvietošanai soli pa solim.
+oem_preconfigured_image_gnome: Iepriekš konfigurēts OEM tēls ar GNOME (raw)
+oem_preconfigured_image_kde: Iepriekš konfigurēts OEM tēls ar KDE (raw)
+oem_preconfigured_image_desc: OEM tēli aparatūras ražotājiem.
+oem_image_gnome: Pašinstalējošs OEM tēls ar GNOME (iso)
+oem_image_kde: Pašinstalējošs OEM tēls ar KDE (iso)
+oem_image_desc: Pašinstalējošs OEM tēls
+network_image: Tīkla tēls
+network_desc: |
+  Lejupielādē instalēšanas sistēmu un visas pakotnes no tiešsaistes
+  repozitorijiem. Piemērots instalēšanai vai jaunināšanai.
+selfinstalling_images: Pašinstalējoši tēli
+selfinstalling_ch_image: Pašinstalējošs konteineru resursdators
+selfinstalling_k3s_image: Pašinstalējošs k3s resursdators
+encrypted_image: Pilnībā šifrēts diska tēls (raw)
+kvm_image: KVM un XEN tēls
+kvm_sdboot_image: KVM tēls ar systemd-boot
+kvm_ch_image: KVM un XEN konteineru resursdators
+kvm_desc: Lietošanai KVM vai XEN HVM hipervizoros
+xen_image: XEN
+xen_desc: Lietošanai XEN PV hipervizoros
+hyperv_image: MS HyperV tēls
+hyperv_ch_image: MS HyperV konteineru resursdators
+hyperv_desc: Virtuālo mašīnu darbināšanai MS HyperV vidē
+vmware_image: VMware tēls
+vmware_ch_image: VMware konteineru resursdators
+vmware_desc: Virtuālo mašīnu darbināšanai VMware vidē
+vmware_vmx_image: VMware VMX
+vmware_vmx_ch_image: VMware VMX konteineru resursdators
+vagrant_image: Vagrant
+vagrant_ch_image: Vagrant konteineru resursdators
+rpi_image: RaspberryPi
+rpi_ch_image: RaspberryPi konteineru resursdators
+pine_image: Pine64
+pine_ch_image: Pine64 konteineru resursdators
+packages_image: Pakotņu tēls
+packages_image_desc: Datu nesējs ar bezsaistes pakotņu repozitoriju.
+openstack_image: OpenStack-Cloud
+openstack_ch_image: OpenStack-Cloud konteineru resursdators
+openstack_desc: Virtuālo mašīnu darbināšanai OpenStack vidē
+virtualbox_image: VirtualBox
+installation_images: Instalēšana
+ports_images: Porti
+ports_info: |
+  openSUSE Leap portus arhitektūrām, kas nav PC, uztur
+  atsevišķas kopienas komandas ar ierobežotiem resursiem.
+jeos_images: JeOS
+jeos_info: Minimāli VM tēli. Arm JeOS tēlus meklējiet <a 
+  href="https://en.opensuse.org/Portal:Arm#Release_supported_platforms">Arm viki
+  lapā</a>
+minimal_vm_images: Minimāla virtuālā mašīna
+minimal_vm_info: Līdzīgi SUSE Linux Enterprise Server Minimal-VM tēliem. Arm 
+  JeOS tēlus meklējiet <a 
+  href="https://en.opensuse.org/Portal:Arm#Release_supported_platforms">Arm viki
+  lapā</a>
+immutable_images: Nemaināma
+immutable_images_info: Leap Immutable ir Leap variants ar transakcionāli 
+  atjauninātu, tikai lasāmu saknes datņu sistēmu; sākot ar Leap 16.1, tas 
+  aizstāj Leap Micro. Instalēšanai no USB iesakām pašinstalējošos tēlus. Sistēmu
+  konfigurējiet pirmajā sāknēšanas reizē ar <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Ignition">Ignition</a> vai <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a>.
+server_aarch64: UEFI Arm 64 bitu serveri un plates (aarch64)
+server_x86_64: Intel vai AMD 64 bitu serveri (x86_64)
+live_images: Live
+vm_images: Virtuālā mašīna
+cloud_images: Mākonis
+cloud_image: Mākoņa tēls
+harvester_cloud_image: Harvester un mākoņa tēls
+cloud_minimal_desc: Minimāls KVM un Xen tēls ar cloud-init
+hardware_images: Aparatūra
+gnome_cd: GNOME LiveCD
+kde_cd: KDE LiveCD
+xfce_cd: Xfce LiveCD
+rescue_cd: Glābšanas LiveCD
+live_info: |
+  Lūdzu, ņemiet vērā šādus live tēlu ierobežojumus:
+  * Tos nevajadzētu lietot instalēšanai vai jaunināšanai. Tās vietā lietojiet instalēšanas datu nesēju
+  * Tajos ir ierobežota pakotņu un draiveru izvēle, tāpēc pēc tiem nevar droši spriest, vai distributīvs darbosies jūsu aparatūrā
+  * Kodolu un initrd nevar atjaunināt, tāpēc tos nevajadzētu lietot kā pastāvīgu instalāciju
+microos_desc: Uz openSUSE Tumbleweed balstīta OS, kas nodrošina transakcionālus 
+  (atomārus) atjauninājumus tikai lasāmā btrfs saknes datņu sistēmā
+choosing_media: Kuru datu nesēju lejupielādēt
+choosing_media_p1: |
+  Parasti iesakām bezsaistes tēlu, jo tajā ir lielākā daļa
+  distributīvā pieejamo pakotņu un instalēšanas laikā nav vajadzīgs
+  tīkla savienojums.
+choosing_media_agama_p1: |
+  <a href="https://github.com/agama-project/agama">Agama</a> ir jaunais instalētājs, ar ko var instalēt Leap 16 un Tumbleweed.
+  Ir plānots Agama papildināt ar bezsaistes instalēšanas atbalstu. Citi instalēšanas datu nesēji, piemēram, pašinstalējošs tēls, tiks pievienoti vēlāk.
+choosing_media_micro_p1: |
+  Instalēšanai no USB vai DVD labākā izvēle ir jaunais pašinstalējošais tēls.
+  Vienkāršs pašinstalēšanas vednis ieraksta diskā iepriekš konfigurētu tēlu un paplašina nodalījumu līdz diska izmēram.
+  <br>
+  Raspberry Pi un līdzīgu ierīču bez USB sāknēšanas atbalsta lietotāji iepriekš konfigurēto tēlu var ierakstīt tieši SD kartē.
+  Ja vēlaties lielāku kontroli pār izvietošanu, iesakām izmantot <a href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a>.
+  <br>
+  Izvietošanas demonstrāciju ar Combustion var noskatīties <a href="https://www.youtube.com/watch?v=ANh5FHZDOxo">šeit</a>.
+  <br>
+  Tos, kas sistēmu nebūs konfigurējuši ar Combustion, sagaidīs jeos-firstboot.
+choosing_media_p2: |
+  Tīkla tēlu iesakām lietotājiem ar ierobežotu interneta savienojuma
+  joslas platumu, jo tas lejupielādēs tikai tās pakotnes, ko
+  izvēlēsieties instalēt, un to apjoms, visticamāk, būs ievērojami
+  mazāks par 4,7 GB.
+choosing_media_micro_p2: |
+  Leap Micro vairs nav tradicionālā instalētāja; tā vietā jālieto pašinstalējošs datu nesējs.
+  Jaunais pakotņu tēls ir vienkārši Leap Micro rpm repozitorija bezsaistes kopija tiem, kam ir izolēta vide.
+documentation: Dokumentācija
+documentation_startup_guide: openSUSE lietošanas sākšanas ceļvedis
+documentation_release_notes: Laidiena piezīmes
+documentation_license: Licence
+documentation_license_link: https://en.opensuse.org/openSUSE:License
+documentation_full_documentation: Pilna dokumentācija
+leap_switch: Vienkārši veidi, kā pāriet uz openSUSE Leap
+leap_switch_p1: |
+  Ja jau lietojat openSUSE, varat to jaunināt, sāknējot no
+  DVD/USB un izvēloties jaunināšanu, vai ar dažām komandām veikt
+  „tiešsaistes jaunināšanu”.
+leap_switch_instructions: Tiešsaistes jaunināšanas norādījumi.
+leap_switch_instructions_link: https://en.opensuse.org/SDB:System_upgrade
+requirements: Sistēmas prasības
+requirements_min: Minimums
+requirements_rec: Ieteicams
+requirements_cpu: CPU
+requirements_cpu_desc: 2 GHz divkodolu procesors vai labāks
+requirements_cpu_slfo_x86_64: 'x86_64: mikroarhitektūras līmenis x86-64-v2 vai augstāks'
+requirements_cpu_slfo_x86_64_link: 
+  https://en.opensuse.org/X86-64_microarchitecture_levels
+requirements_cpu_slfo_ppc64le: 'ppc64le: POWER9 vai jaunāks'
+requirements_cpu_slfo_s390x: 's390x: z14 vai jaunāks'
+requirements_mem: Atmiņa
+requirements_mem_desc: $value fiziskā RAM + papildu atmiņa jūsu darba slodzei
+requirements_hdd: Krātuve
+requirements_hdd_desc: Vairāk nekā 40 GB brīvas vietas cietajā diskā
+requirements_hdd_root: / (saknes) nodalījums
+requirements_hdd_var: /var nodalījums
+requirements_hdd_size_desc: $value pieejamas vietas diskā
+requirements_hdd_swap_info: lai kubernetes darbotos pareizi, maiņatmiņai jābūt 
+  izslēgtai
+requirements_hdd_ssd_info: SSD ar lielu rakstīšanas ātrumu
+requirements_dvd_desc: DVD diskdzinis vai USB ports instalēšanas datu nesējam
+requirements_net: Tīkls
+requirements_net_desc: Interneta piekļuve noder, bet tīkla instalētājam tā ir 
+  nepieciešama
+requirements_net_conn: Pilna savienojamība starp visiem klastera datoriem
+requirements_net_mac: Unikāls resursdatora nosaukums un MAC adrese katram 
+  mezglam
+tw_switch: Vienkārši veidi, kā pāriet uz openSUSE Tumbleweed
+tw_switch_p1: |
+  Ja jau lietojat openSUSE, varat to jaunināt, sāknējot no
+  DVD/USB un izvēloties jaunināšanu, vai ar dažām komandām veikt
+  „tiešsaistes jaunināšanu”.
+tw_switch_instructions: Jaunināšanas norādījumi.
+tw_switch_instructions_link: https://en.opensuse.org/openSUSE:Tumbleweed_upgrade
+upgrade_table_linux: No vecākas versijas vai cita Linux distributīva
+upgrade_table_windows: No Windows
+upgrade_table_mac: No macOS
+upgrade_table_linux_dvd: Kā ierakstīt DVD Linux sistēmā.
+upgrade_table_linux_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_Linux
+upgrade_table_windows_dvd: Kā ierakstīt DVD Windows sistēmā.
+upgrade_table_windows_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_Microsoft_Windows
+upgrade_table_mac_dvd: Kā ierakstīt DVD macOS sistēmā.
+upgrade_table_mac_dvd_link: 
+  https://en.opensuse.org/SDB:Download_help#Using_MacOS_X_.2810.3_and_above.29
+upgrade_table_linux_usb: Kā izveidot sāknējamu USB zibatmiņu Linux sistēmā.
+upgrade_table_linux_usb_link: https://en.opensuse.org/SDB:Live_USB_stick
+upgrade_table_windows_usb: Kā izveidot sāknējamu USB zibatmiņu Windows sistēmā.
+upgrade_table_windows_usb_link: 
+  https://en.opensuse.org/SDB:Create_a_Live_USB_stick_using_Windows
+upgrade_table__mac_usb: Kā izveidot sāknējamu USB zibatmiņu macOS sistēmā.
+upgrade_table__mac_usb_link: 
+  https://en.opensuse.org/SDB:Create_a_Live_USB_stick_using_Mac_OS_x
+verify_download: Pirms lietošanas pārbaudiet lejupielādi
+verify_download_p1: |
+  Lejupielādes kontrolsummu var pārbaudīt ar daudzām lietotnēm. Šāda
+  pārbaude ir svarīga: tā apstiprina, ka tiešām saņēmāt to ISO datni,
+  ko gribējāt lejupielādēt, nevis kādu bojātu versiju.
+verify_download_p2: |
+  Katram ISO piedāvājam kontrolsummas datni ar atbilstošo SHA256 summu un paraksta datni ar kriptogrāfisko parakstu.
+verify_download_p3: |
+  Lai pārliecinātos par lejupielādētās datnes integritāti, ar sha256sum varat pārbaudīt kontrolsummu, bet ar gpgv – kriptogrāfisko parakstu.
+verify_download_pubkey: Tam jābūt
+verify_download_help: Vairāk palīdzības lejupielādes pārbaudei lasiet lapā
+verify_download_checksums_help: Kontrolsummu palīdzība
+verify_download_checksums_help_link: 
+  https://en.opensuse.org/SDB:Download_help#Checksums
+desktops: Daudz darbvirsmu, trīs pēc noklusējuma
+desktops_p1: |
+  openSUSE līdzdarbošanās process ļauj darbvirsmu izstrādē piedalīties
+  ikvienam, tāpēc instalētājā varat izvēlēties sev tīkamāko. Mēs aktīvi
+  piedāvājam trīs darbvirsmas vides, bet vēl vairāk to ir instalētāja
+  izvērstajā programmatūras skatā.
+installation: Instalējiet tā, kā gribat
+installation_alt: Instalētāja ekrānattēls
+installation_p1: |
+  openSUSE instalēšanas process piedāvā visas iespējas, kas vien varētu
+  būt vajadzīgas. Gribat instalēt sistēmu ar peli un tastatūru?
+  Palaidiet instalētāju grafiskajā režīmā. Nav pa rokai peles?
+  Ieslēdziet termināļa klientu un instalējiet tajā. Datoram nevar
+  piekļūt fiziski? Savienojieties ar instalētāju attālināti un
+  turpiniet instalēšanu. Tik vienkārši.
+points_transparent: Viss ir caurskatāms
+points_transparent_p1: |
+  No sākuma līdz beigām katras distributīvos iekļautās pakotnes pirmkods
+  un būvēšanas skripti ir atklāti un redzami ikvienam. Šaubāties par
+  kādu pirmkodu? Apskatiet to būvēšanas pakalpojumā.
+points_free: Brīvā programmatūra? Jūsu izvēle
+points_free_p1: |
+  Distributīvu pakotnes ir sadalītas brīvajos un nebrīvajos
+  repozitorijos. Negribat lietot nebrīvās pakotnes? Nebrīvo
+  repozitoriju var viegli atspējot. Tā ir jūsu, nevis mūsu izvēle.
+points_welcoming: Līdzdarbošanās ir gaidīta
+points_welcoming_p1: |
+  Mēs cenšamies kopienai izpatikt, un tas izdodas tikai tad, ja kopiena
+  skaļi pasaka, kas tai vajadzīgs. Tāpēc rūpējamies, lai līdzdarboties
+  būtu pēc iespējas vieglāk.
+preconfigured_image: Iepriekš konfigurēts tēls (raw)
+preconfigured_image_desc: Iepriekš konfigurēts tēls (raw)
+preconfigured_qcow_image: Iepriekš konfigurēts tēls (qcow)
+preconfigured_dasd_image: Iepriekš konfigurēts tēls DASD krātuvei (raw)
+preconfigured_dasd_desc: IBM zSystems un LinuxONE sistēmām ar ECKD DASD krātuvi
+preconfigured_fba_image: Iepriekš konfigurēts tēls FBA krātuvei (raw)
+preconfigured_fba_desc: IBM zSystems un LinuxONE sistēmām ar FBA DASD krātuvi
+preconfigured_fcp_image: Iepriekš konfigurēts tēls FCP krātuvei (raw)
+preconfigured_fcp_desc: IBM zSystems un LinuxONE sistēmām ar SCSI krātuvi, kas 
+  pievienota caur FCP
+preconfigured_rt_image: Iepriekš konfigurēts reāllaika tēls (raw)
+encrypted_rt_image: Pilnībā šifrēts reāllaika tēls (raw)
+selfinstall_image: Pašinstalējošs tēls
+selfinstall_immutable_image: Nemaināmas sistēmas pašinstalējošs tēls
+selfinstall_immutable_desc: |
+  Nemaināms variants ar tikai lasāmu saknes datņu sistēmu un transakcionāliem
+  atjauninājumiem. Leap Micro pēctecis. Konfigurējiet to pirmajā sāknēšanas
+  reizē ar Ignition vai Combustion.
+selfinstall_rt_image: Pašinstalējošs reāllaika tēls
+snapper: Sistēma sabojāta? Tā vairs nav problēma
+snapper_alt: YaST Snapper moduļa ekrānattēls
+snapper_p1: |
+  Datņu sistēmas momentuzņēmumi uztur jūsu datņu sistēmu kārtībā:
+  instalējot programmatūru un atjauninājumus, automātiski tiek veidoti
+  dublējumi. Vienkārši sāknējiet no agrāka momentuzņēmuma, un
+  pēc dažām minūtēm sistēma atkal darbosies.
+software: Iegūt programmatūru vēl nav bijis tik viegli
+software_alt: Iepirkumu maisiņš
+software_p1: |
+  Mūsu starpā runājot, apstaigāt visas vietnes, lai savāktu vajadzīgo
+  programmatūru, ir liels darbs. Tiešsaistes programmatūras centrs to
+  ievērojami atvieglo, vienuviet apkopojot programmatūru no ļoti daudziem
+  avotiem.
+software_get: Iegūt programmatūru
+transactional: Transakcionāls serveris
+transactional_p1: |
+  Instalētājs tagad atbalsta jaunu sistēmas lomu „Transakcionāls
+  serveris”, kas radusies openSUSE Kubic projektā. Šai sistēmas
+  lomai ir jauna atjaunināšanas sistēma, kas atjauninājumus lieto
+  atomāri (kā vienu operāciju) un vajadzības gadījumā ļauj tos
+  viegli atcelt. Šo iespēju pamatā ir pakotņu pārvaldības rīki, ko
+  izmanto arī visi pārējie SUSE un openSUSE distributīvi. Tas
+  nozīmē, ka lielākā daļa RPM pakotņu, kas darbojas ar citām
+  openSUSE distributīvu sistēmas lomām, darbojas arī ar sistēmas
+  lomu „Transakcionāls serveris”.
+zypper: Zypper – jūsu jaunais iecienītākais pakotņu pārvaldnieks
+zypper_alt: zypper ekrānattēls
+zypper_p1: |
+  Tas ir ātrs un viegli apgūstams. Tam ir zypper-apt – saderības slānis
+  lietošanai ar apt un apt-get komandām. Tā pamatā ir libsolv, kas
+  nodrošina gan ātrumu, gan atkārtojamu atkarību atrisināšanu.
+  Saskarne ir skaidra un piemēroti iekrāsota, lai to būtu viegli
+  lasīt. Tas ir ideāls, ko gan vēl piebilst?
+index: openSUSE distributīvi
+index_p1: Darbvirsmai, serverim un visam, kas pa vidu
+index_desktop: Darbvirsma
+index_desktop_p1: Distributīvu izlase darbvirsmai
+index_server: Serveris
+index_server_p1: Distributīvu izlase serverim
+index_full: Vai arī dodieties tieši uz distributīvu lejupielādes lapām
+desktop: openSUSE darbvirsmas distributīvi
+desktop_p1: |
+  Divi distributīvi, kas valda pār visiem (tagad zaļā krāsā!)
+desktop_tumbleweed_p1: Izstrādātājiem, openSUSE līdzstrādniekiem, spēlētājiem un
+  Linux/FOSS entuziastiem
+desktop_tumbleweed_p2: Nepārtraukto laidienu distributīvs ar openSUSE projekta 
+  jaunākajām pakotnēm.
+desktop_leap_p1: Sistēmu administratoriem, uzņēmumu izstrādātājiem un 
+  „parastiem” darbvirsmas lietotājiem
+desktop_leap_p2: Regulāru laidienu distributīvs, kas apvieno uzņēmumu līmeņa 
+  inženieriju un kopienas veidotus jauninājumus.
+server: openSUSE serveru distributīvi
+server_p1: |
+  Četri patīkami garlaicīgi distributīvi – kā tam vienmēr vajadzētu būt
+server_tumbleweed_p1: Izstrādātājiem, openSUSE līdzstrādniekiem, spēlētājiem un 
+  Linux/FOSS entuziastiem
+server_tumbleweed_p2: Nepārtraukto laidienu distributīvs ar openSUSE projekta 
+  jaunākajām pakotnēm.
+server_leap_p1: Sistēmu administratoriem, uzņēmumu izstrādātājiem un „parastiem”
+  serveru lietotājiem
+server_leap_p2: Regulāru laidienu distributīvs, kas apvieno uzņēmumu līmeņa 
+  inženieriju un kopienas veidotus jauninājumus.
+server_microos_p1: Viena uzdevuma servera lietotnēm
+server_microos_p2: Izstrādāts konteineru darba slodžu mitināšanai ar 
+  automatizētu administrēšanu un ielāpu lietošanu
+server_leapmicro_p1: Perifērijas (edge), iegultajām, IoT un citām sistēmām
+server_leapmicro_p2: Īpaši uzticama, viegla operētājsistēma konteinerizētām un 
+  virtualizētām darba slodzēm.
+new_version_available: $distro_name tagad var lejupielādēt
+new_version_testing: $distro_name tagad var lejupielādēt un testēt
+view_distro: Skatīt $distro_name
+x86_64: Intel vai AMD 64 bitu galddatori, klēpjdatori un serveri (x86_64)
+i686: Intel vai AMD 32 bitu galddatori, klēpjdatori un serveri (i686)
+aarch64: UEFI Arm 64 bitu serveri, galddatori, klēpjdatori un plates (aarch64)
+armv7l: UEFI Arm 32 bitu serveri, galddatori, klēpjdatori un plates (armv7l)
+ppc64le: PowerPC serveri, little-endian (ppc64le)
+s390x: IBM zSystems un LinuxONE (s390x)
+overview: Pārskats
+download: Lejupielādēt
+alternative_downloads: Citas lejupielādes
+alternative_downloads_desc: Piedāvājam arī $options tēlus. Skatiet 
+  $alternative_downloads!
+MicroOS_features:
+  idea:
+    name: Filozofija
+    description: |
+      ### Paredzama
+      * Darbības laikā netiek mainīta
+      * Katrā sāknēšanas reizē nemainīgi darbina tos pašus artefaktus
+
+      ### Mērogojama
+      * Darbības laikā nav jātērē pūles atsevišķu instanču konfigurēšanai
+      * Var viegli izvietot atkārtoti ar paredzamu rezultātu
+
+      ### Uzticama
+      * Automātiska atkopšanās no kļūdainiem atjauninājumiem
+  update:
+    name: Atomāri atjauninājumi
+    description: |
+      ###  Transakcionāli atjauninājumi
+
+      #### Unikāli
+      Izmantojot btrfs ar momentuzņēmumiem, MicroOS datņu sistēmas vēsturi
+      glabā, aizņemot ļoti maz vietas. Visas `/etc` konfigurācijas datnes
+      ietilpst momentuzņēmumā un tiek atritinātas kopā ar to.
+
+      #### Elastīgi
+      * Nav vajadzīgs jauns pakotņu formāts, izmantojiet standarta openSUSE RPM
+      * Nav izmēra ierobežojumu ne nodalījumiem, ne operētājsistēmai
+      * Viegli papildināt
+  shield:
+    name: Atritināšana
+    description: |
+      ### MicroOS ir nemaināma OS, atritināt ir vienkārši
+      * Nemaināma: diskā nekas netiek mainīts
+      * Lai atritinātu, pārstartējiet vecākā BTRFS momentuzņēmumā
+  key:
+    name: Droši atjauninājumi
+    description: |
+      * Saņemiet atjauninājumus caur HTTPS
+      * Pakotnes un repozitorijus paraksta mūsu būvēšanas sistēma
+      * Pakotnes tiek pārbaudītas
+      * Atkarību konflikta gadījumā nekas netiek atjaunināts
+      * Vieta netiek izšķiesta: ja atjaunināšana neizdodas, datņu sistēmas momentuzņēmumi tiek dzēsti
+  work:
+    name: Darba slodzes
+    description: |
+      Lietotnes tiek instalētas konteineros, nevis saknes datņu sistēmā:
+      * Nodalītas no pamata datņu sistēmas
+      * Ļaunprātīgām lietotnēm grūtāk apdraudēt sistēmu
+      * Jauna instalācija bez pārstartēšanas
+      * Var atjaunināt atomāri (izveidot jaunu, nobeigt veco)
+      * Viegla atritināšana
+  tool:
+    name: Atkļūdošana
+    description: |
+      ### Atkļūdošanas rīkkopas konteiners
+      * Palaiž privileģētu konteineru
+      * Saknes datņu sistēma pieejama zem `/media/root`
+      * Vajadzīgos rīkus instalē ar zypper, tie pieejami bez pārstartēšanas
+      * Saglabājas starp lietošanas reizēm
+Tumbleweed_features:
+  update:
+    name: Nepārtraukti atjaunināts
+    description: |
+      Instalējat vienreiz un priecājaties mūžīgi. Vairs nav ik pēc sešiem mēnešiem jāraizējas par milzīgiem sistēmas jauninājumiem, kas var padarīt sistēmu nelietojamu.
+  knife:
+    name: Pašā attīstības priekšgalā
+    description: |
+      Bieži atjauninājumi ne tikai novērš ievainojamības un kļūdas, bet arī atspoguļo jaunākās iespējas un sasniegumus: svaigus kodolus, svaigus draiverus un nesenas darbvirsmas vides versijas.
+  home:
+    name: Stabils
+    description: |
+      Atjauninājumi tiek rūpīgi testēti pēc nozares kvalitātes standartiem, izmantojot būvēšanas pakalpojumu, ko mums apskauž citi Linux distributīvi. Katra jaunā pakotnes versija tiek testēta ne tikai atsevišķi: savstarpēji tiek testētas arī dažādas versiju kopas, lai jūsu sistēma būtu iekšēji saskaņota.
+  user:
+    name: Vienkārši lietojams
+    description: |
+      Ar vienu komandu varat atjaunināt tūkstošiem pakotņu, atritināt sistēmu līdz pagājušās nedēļas momentuzņēmumam, atkal atgriezties tagadnē un pat priekšlaikus aplūkot gaidāmos laidienus.
+  cpu:
+    name: Labi sadzīvo ar jūsu aparatūru
+    description: |
+      Būdams pašā attīstības priekšgalā un rūpīgi testēts, Tumbleweed kalpo jūsu aparatūrai un ierīcēm tā, kā to spēj vien retais Linux distributīvs, tāpēc tas lieliski der gan darbstacijām, gan klēpjdatoriem.
+  key:
+    name: Drošs
+    description: |
+      Ja notiek kas nevēlams, vienmēr varat atritināt sistēmu iepriekšējā stāvoklī un atrast datnes un programmas tieši tādas, kādas tās bija pirms neveiksmīgā atjauninājuma.
+  shield:
+    name: Aizsargāts
+    description: |
+      Būvēts no jaunākajiem kodola laidieniem, kompilēts ar jaunākajiem Spectre / Meltdown mazināšanas ielāpiem, ar pēc noklusējuma ieslēgtu ugunsmūri un stingru drošības politiku – par jūsu drošību ir padomāts jau no paša sākuma.
+  power:
+    name: Jaudīgs
+    description: |
+      Izmantojot tehnoloģijas, ar ko openSUSE ir slavena, piemēram, `Btrfs` datņu sistēmu, komandrindas rīku `snapper` un pārbaudīto `YaST` „vadības paneli”, Tumbleweed dod jums pilnu kontroli pār sistēmu: iestatiet, ko vēlaties, un viss. Vairs nav jāraizējas, ka sistēma jaucas jūsu darbā.
+  plant:
+    name: Stingri stāv uz zemes
+    description: |
+      Tumbleweed pamatā ir gadu desmitiem ilga lietošana, testēšana un atkļūdošana, ko veikuši simtiem pieredzējušu lietotāju, izstrādātāju, sistēmu administratoru un prasīgu darītāju, kuri nevar atļauties riskēt ar savu darbu. Tumbleweed stabilitāte iemiesota daudzās pamatpakotnēs, kuru DNS nāk no cienījamā SUSE Linux Enterprise Server.
+  gamepad:
+    name: Spēlēšana
+    description: |
+      Tumbleweed lietotājiem piedāvā jaunāko ar spēlēm saistīto programmatūru. Tā kā Linux atbalsts spēlēm strauji uzlabojas, tas ir svarīgi, lai jūsu iecienītās spēles darbotos plūstoši, ātri un bez problēmām.
+leap_ovw_title: Pavisam jauns openSUSE veidošanas ceļš ar garāku dzīves ciklu
+leap_ovw_desc: Leap 16.0 turpina jaukto pieeju, apvienojot SUSE Linux Enterprise
+  (SLE) pirmkodu ar kopienas izstrādēm, un nodrošina stabilitāti, kādai citi 
+  Linux distributīvi nespēj līdzināties. Ar jauno, <strong>līdz 24 mēnešiem 
+  pagarināto atbalsta laiku</strong> Leap sniedz lietotājiem, izstrādātājiem un 
+  sistēmu administratoriem vienu no labākajām un uzticamākajām Linux pieredzēm.
+tumbleweed_ovw_title: Mūsdienīga darbvirsmas un serveru operētājsistēma
+tumbleweed_ovw_desc: 'Ar Tumbleweed nav grūti jāizvēlas starp to, ko vērtējat: brīvību
+  vai drošību, kontroli vai aizsardzību, tehnoloģijām vai stabilitāti – ar Tumbleweed
+  vilks ir paēdis un kaza dzīva!'
+leap_micro_ovw_title: Leap Micro ir īpaši uzticama, viegla operētājsistēma 
+  konteinerizētām un virtualizētām darba slodzēm.
+leap_micro_ovw_desc_p1: Šīs kopienas versijas pamatā ir SUSE Linux Micro, kas 
+  izmanto SUSE Linux Enterprise uzņēmumu līmeņa drošības un atbilstības 
+  komponentes. Šāda tehnoloģiju apvienošana dod mūsdienīgu, nemaināmu un 
+  izstrādātājiem draudzīgu OS platformu.
+leap_micro_ovw_desc_p2: Kopš versijas 6.0 Leap Micro piedāvā pašinstalējošu 
+  tēlu, neapstrādātu (raw) tēlu un pakotņu DVD, kas var kalpot kā bezsaistes 
+  repozitorijs. Jebkurai instalēšanai no USB iesakām pašinstalējošo tēlu, jo 
+  tradicionālos instalētājus vairs nelietojam. Instalēšanu var automatizēt un 
+  pielāgot ar <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Ignition">Ignition</a> vai <a 
+  href="https://github.com/openSUSE/combustion">Combustion</a>, vai ar 
+  jeos-firstboot vedni. Izmēģiniet <a 
+  href="https://opensuse.github.io/fuel-ignition/">Fuel Ignition</a> – mūsu 
+  tiešsaistes Ignition konfigurācijas ģeneratoru.
+leap_micro_ovw_desc_p3: Izmēģiniet Leap Micro virtuālajās mašīnās ar <a 
+  href="https://www.suse.com/c/happened-kernel-xen/">Xen</a> vai KVM. Raspberry 
+  Pi vai citā vienkristāla sistēmas aparatūrā var lietot iepriekš konfigurēto 
+  tēlu. Gan iepriekš konfigurētie, gan pašinstalējošie tēli paredzēti lietošanai
+  kopā ar USB zibatmiņā ierakstītu <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a>, kas 
+  ļauj veikt konfigurēšanu jebkurā pirmajā sāknēšanas reizē, pēc izvēles 
+  aizsargājot izmaiņas ar noklusējuma paroli.
+leap_micro_ovw_video_desc: Leap Micro 6.1 instalēšanas demonstrācija ar pilna 
+  diska šifrēšanu un divfaktoru autentifikāciju vidē cockpit.
+leap_156_ovw_video_desc: Leap 15.6 laidiena tiešraide
+leap_160_ovw_video_desc: Leap 16.0 laidiena tiešraide
+watch_on_youtube: Skatīties YouTube
+watch_on_youtube_external: Skatīties YouTube (ārēja vietne)
+youtube_video_player: YouTube video atskaņotājs
+microos_ovw_title: Mikropakalpojumu OS, kas nodrošina transakcionālus (atomārus)
+  atjauninājumus tikai lasāmā btrfs saknes datņu sistēmā
+microos_ovw_desc_p1: Izstrādāta konteineru darba slodžu mitināšanai ar 
+  automatizētu administrēšanu un ielāpu lietošanu. Instalējot openSUSE MicroOS, 
+  iegūstat ātru, mazu vidi konteineru vai jebkuras citas tādas darba slodzes 
+  izvietošanai, kurai noder transakcionāli atjauninājumi. Tā kā tas ir 
+  nepārtraukto laidienu distributīvs, programmatūra vienmēr ir aktuāla.
+microos_ovw_desc_p2: MicroOS piedāvā bezsaistes tēlu. Galvenā atšķirība no 
+  pašinstalējošā un raw tēla ir tā, ka bezsaistes tēlam ir instalētājs. Raw un 
+  pašinstalējošo tēlu pēc ierakstīšanas diskā var pielāgot ar combustion vai 
+  pašrocīgi pašā tēlā. Var izvēlēties arī reāllaika kodolu.
+microos_ovw_desc_p3: Izmēģiniet MicroOS virtuālajās mašīnās ar <a 
+  href="https://www.suse.com/c/happened-kernel-xen/">Xen</a> vai KVM. Raspberry 
+  Pi vai citā vienkristāla sistēmas aparatūrā var lietot iepriekš konfigurēto 
+  tēlu kopā ar <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a> 
+  iespējām sāknēšanas procesā. Gan iepriekš konfigurētie, gan pašinstalējošie 
+  tēli paredzēti lietošanai kopā ar USB zibatmiņā ierakstītu  <a 
+  href="https://en.opensuse.org/Portal:MicroOS/Combustion">Combustion</a>,  kas 
+  ļauj veikt konfigurēšanu jebkurā pirmajā sāknēšanas reizē, pēc izvēles 
+  aizsargājot izmaiņas ar noklusējuma paroli.
+preconfigured_base_image: Iepriekš konfigurēts pamata tēls (raw)
+encrypted_base_image: Pilnībā šifrēts pamata tēls (raw)
+preconfigured_base_qcow_image: Iepriekš konfigurēts pamata tēls (qcow)
+vmware_base_image: VMware pamata tēls
+selfinstall_base_image: Pašinstalējošs pamata tēls
+preconfigured_base_64k_image: Iepriekš konfigurēts 64k pamata tēls (raw)
+encrypted_base_64k_image: Pilnībā šifrēts 64k pamata tēls (raw)
+selfinstall_base_encrypted_64k_image: Pilnībā šifrēts pašinstalējošs 64k pamata 
+  tēls (iso)
+selfinstall_base_64k_image: Pašinstalējošs 64k pamata tēls (iso)
+preconfigured_64k_image: Iepriekš konfigurēts 64k tēls (raw)
+encrypted_64k_image: Pilnībā šifrēts 64k tēls (raw)
+selfinstall_64k_image: Pašinstalējošs 64k tēls (iso)
+selfinstall_encrypted_64k_image: Pilnībā šifrēts pašinstalējošs 64k tēls (iso)
